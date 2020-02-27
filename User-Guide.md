@@ -11,4 +11,5 @@ Select a topic below:
 - [[Changing themes]]
 - [[Statistics]]
 - [[Importing/Exporting]]
+- [[Printing]]
 - [[Miscellaneous]]
