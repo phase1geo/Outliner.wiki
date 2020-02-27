@@ -6,7 +6,7 @@ Select a topic below:
 - [[Adding rows]]
 - [[Adding notes]]
 - [[Editing text]]
-- [[Search/Replace]]
+- [[Search\/Replace]]
 - [[Zooming]]
 - [[Changing themes]]
 - [[Statistics]]
