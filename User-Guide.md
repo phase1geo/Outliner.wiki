@@ -5,6 +5,7 @@ Select a topic below:
 - [[File Handling]]
 - [[Adding rows]]
 - [[Adding notes]]
+- [[Adding tags]]
 - [[Editing text]]
 - [[Search - Replace]]
 - [[Zooming]]
@@ -13,3 +14,5 @@ Select a topic below:
 - [[Importing/Exporting]]
 - [[Printing]]
 - [[Miscellaneous]]
+
+- [[Outliner File Format]]
