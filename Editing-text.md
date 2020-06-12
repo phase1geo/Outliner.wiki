@@ -32,3 +32,17 @@ The following formatting options are available:
 ## Markdown
 
 In addition to rich text formatting as specified above, you can also choose to use Markdown syntax formatting options when editing text.  Any text surrounded by the appropriate Markdown syntax will be immediately formatted.  The choice to enable Markdown formatting is available in the **Properties** panel available in the header bar of the application.
+
+The following Markdown syntax is supported (note that not all rich text formatting is available with Markdown):
+
+| Syntax | Description |
+| - | - |
+| **\#** _text_ | Identifies the entire line as a header (you may enter 1 to 6 hash symbols to control header size). |
+| **\*\*** _text_ **\*\***<br>**\_\_** _text_ **\_\_** | Emboldens surrounded text. |
+| **\*** _text_ **\***<br>**\_** _text_ **\_** | Italicizes surrounded text. |
+| **\`** _text_ **\`** | Displays surrounded text in monospace. |
+| **-** _text_ <br>**+** _text_<br>**\*** _text_ | Identifies line of text as an unordered list item. |
+| _number_ **.** | Identifies line of text as an ordered list item. |
+| **\[** _text_ **\](** _url_ **)** | Higlights the text as a clickable link that will load in a web browser when clicked. |
+| **\<mailto:** _email-address_ **>** | Highlights the text as a clickable link that will create an email when clicked. |
+| **<** _url_ **>** | Highlights the text as a clickable link that will load in a web browser when clicked. |
