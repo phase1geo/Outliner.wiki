@@ -21,6 +21,14 @@ The following formatting options are available:
 | Underline | Click the button to toggle underlining on/off. |
 | Strikethrough | Click the button to toggle strikethrough on/off. |
 | Code | Click the button to toggle code (monospace) text type on/off. |
+| Header | Click the button to select one of the six available header types or clear the header formatting. |
+| Link | Click the toggle button to make the selected text a clickable link.  If the selected text contains a valid http, https, or mailto URL, the URL will be automatically entered into the URL field of the popup window; otherwise, the popup window will be displayed, allowing the user to add the URL.  Once a valid URL has been entered, the Apply button will be enabled.  To remove a URL, click the toggle button, remove the URL location and click on the Apply button. |
+| Superscript | Click the button to toggle superscript text type on/off. |
+| Subscript | Click the button to toggle subscript text type on/off. |
 | Highlighting | Click the color button to highlight the background of the selected text to the shown color.  To change the color, simply click on the dropdown button to display the color picker. |
 | Font Color | Click the color button to set the forground color of the selected text to the shown color.  To change the color, simply click on the dropdown button to display the color picker. |
-| Link | Click the toggle button to make the selected text a clickable link.  If the selected text contains a valid http, https, or mailto URL, the URL will be automatically entered into the URL field of the popup window; otherwise, the popup window will be displayed, allowing the user to add the URL.  Once a valid URL has been entered, the Apply button will be enabled.  To remove a URL, click the toggle button, remove the URL location and click on the Apply button. |
+| Clear All Formatting | Click the button to clear all formatting of selected text. |
+
+## Markdown
+
+In addition to rich text formatting as specified above, you can also choose to use Markdown syntax formatting options when editing text.  Any text surrounded by the appropriate Markdown syntax will be immediately formatted.  The choice to enable Markdown formatting is available in the **Properties** panel available in the header bar of the application.
