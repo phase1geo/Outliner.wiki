@@ -15,9 +15,12 @@ Outliner currently has built-in support for exporting Outliner information as se
 
 * HTML
 * Markdown
-* Minder
+* Minder (versions 1.x and 2.x)
+* ODT
 * OPML
+* OrgMode
 * PDF
+* RTF
 * Plaintext
 
 To export to a given file type, select the Export button in the header bar, and choose the Export menu option.  This will open a standard file save window.  At the bottom of the window, change the file type selector to the desired type, give the file a name, and click the Export button.
