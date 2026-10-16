@@ -1,3 +1,3 @@
 Welcome to the Outliner wiki!
 
-- [[User Guide]]
+- [User Guide](https://phase1geo.github.io/Outliner)
